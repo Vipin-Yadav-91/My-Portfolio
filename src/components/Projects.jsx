@@ -8,8 +8,8 @@ const projectsData = [
     description:
       'A full-stack Human Resource Management System built during summer internship to manage employee records, attendance, and roles efficiently.',
     tech: 'Java • Spring Boot • REST API • Render',
-    github: '#',
-    live: '#',
+    github: 'https://github.com/Vipin-Yadav-91',
+    live: 'https://hrms-project-3-uhgc.onrender.com/',
   },
   {
     category: 'Frontend Clone',
@@ -17,7 +17,7 @@ const projectsData = [
     description:
       'A clean, responsive quick-commerce storefront layout featuring product grids, category cards, and smooth hover transitions.',
     tech: 'HTML • CSS Flexbox • JavaScript',
-    github: '#',
+    github: 'https://github.com/Vipin-Yadav-91',
     live: '#',
   },
   {
